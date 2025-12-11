@@ -1,0 +1,6 @@
+statik_analiz_ornek/
+├── main.py
+├── auth.py
+├── storage.py
+├── config.py
+└── secrets.txt
